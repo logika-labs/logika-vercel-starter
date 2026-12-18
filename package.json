@@ -1,0 +1,26 @@
+{
+  "name": "logika-starter-vercel",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A Next.js app on Vercel that sends its spans, and the AI SDK's, to Logika through logika-otel",
+  "type": "module",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start"
+  },
+  "dependencies": {
+    "@ai-sdk/otel": "1.0.194",
+    "@opentelemetry/api": "1.9.1",
+    "ai": "7.1.4",
+    "logika-otel": "^0.1.3",
+    "next": "16.5.1",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^24.19.4",
+    "@types/react": "19.3.3",
+    "typescript": "^5.9.3"
+  }
+}
